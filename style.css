@@ -1,0 +1,586 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5f7fa;
+  margin: 0%;
+  padding: 20px 60px;
+  font-family: "Roboto", sans-serif;
+}
+/* nav-section */
+.navbar {
+  /* border: 1px solid red; */
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+}
+.nav-links a {
+  color: black;
+  font-weight: 500;
+  font-size: 17.16px;
+  text-decoration: none;
+}
+.btn1 {
+  background-color: #75bf7a;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  width: 182px;
+  height: 50px;
+  font-size: 22px;
+  font-weight: 600;
+}
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+/* hero-section */
+.sec-hero {
+  /* border: 1px solid blue; */
+  background-color: rgba(220, 220, 220, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 103px;
+}
+#heading-one {
+  max-width: 557px;
+  margin-top: 160px;
+  margin-bottom: 20px;
+  font-weight: 800;
+  font-size: 66px;
+}
+.hero-sec-para {
+  color: #9e9da2;
+  width: 540px;
+  height: 120px;
+  margin-top: 20px;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 28px;
+}
+.hero-content {
+  flex: 1;
+}
+.btn2 {
+  width: 260px;
+  height: 66px;
+  background-color: black;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  margin-right: 30px;
+  font-size: 24px;
+  font-weight: 700;
+}
+.btn3 {
+  width: 260px;
+  height: 66px;
+  background-color: black;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+}
+.hero-image {
+  margin-top: 98px;
+  flex: 1;
+}
+.hero-image img {
+  max-width: 553px;
+  height: 550px;
+}
+/* form-section */
+.green-box {
+  width: 100%;
+  height: auto;
+  background-color: #75bf7a;
+  margin-top: 50px;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.input-heading {
+  color: white;
+  max-width: 240px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  margin-left: 70px;
+}
+.input-form {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex: 1;
+}
+.input-form input {
+  flex: 1;
+  height: 67px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 25px;
+  font-size: 20px;
+}
+.btn4 {
+  width: 260px;
+  height: 66px;
+  background-color: black;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  margin-right: 70px;
+  font-size: 24px;
+  font-weight: 700;
+}
+/* how-tere-works */
+.tere-works-h2 {
+  margin-top: 128px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 46px;
+}
+.tere-works-p {
+  margin: 15px auto 0;
+  width: 620px;
+  height: auto;
+  text-align: center;
+  color: #9e9da2;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 100px;
+}
+.card-1 .c1-img1 {
+  width: 70px;
+  height: 70px;
+  display: block;
+  margin-left: auto;
+}
+.card-1 .c1-heading1 {
+  font-size: 22px;
+  font-weight: 800;
+  text-align: right;
+}
+.card-1 .c1-para1 {
+  color: #9e9da2;
+  width: 290px;
+  /* height: 91px; */
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  text-align: right;
+}
+.card-1 .c1-img3 {
+  width: 70px;
+  height: 70px;
+  display: block;
+  margin-left: auto;
+}
+.card-1 .c1-heading3 {
+  font-size: 22px;
+  font-weight: 800;
+  text-align: right;
+}
+.card-1 .c1-para3 {
+  color: #9e9da2;
+  width: 290px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  text-align: right;
+}
+.big-circle {
+  background-color: #75bf7a;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.big-circle img {
+  width: 278px;
+  height: auto;
+}
+.card-2 .c2-img2 {
+  width: 70px;
+  height: 70px;
+}
+.card-2 .c2-heading2 {
+  font-size: 22px;
+  font-weight: 800;
+  text-align: left;
+}
+.card-2 .c2-para2 {
+  color: #9e9da2;
+  width: 290px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  text-align: left;
+}
+.card-2 .c2-img4 {
+  width: 70px;
+  height: 70px;
+}
+.card-2 .c2-heading4 {
+  font-size: 22px;
+  font-weight: 800;
+  text-align: left;
+}
+.card-2 .c2-para4 {
+  color: #9e9da2;
+  width: 290px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  text-align: left;
+}
+.dots-image {
+  margin-top: 85px;
+}
+.dots-image img {
+  width: 65px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+/* tere benefits */
+.terebenefits {
+  margin-top: 87px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 46px;
+}
+/* 01 */
+.benefits-box {
+  background-color: white;
+  border-radius: 10px;
+  margin-left: 40px;
+  padding: 40px 90px 40px 50px;
+  width: 1060px;
+  height: 304px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+.text-div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.heading-row {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.text-div .heading01 {
+  width: 107px;
+  font-weight: 500;
+  font-size: 88px;
+  line-height: 1px;
+  color: #75bf7a;
+}
+.flex-work01 {
+  width: 218px;
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 32px;
+  margin: 0%;
+  margin-top: 15px;
+}
+.para01 {
+  width: 385px;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 23px;
+  color: #9e9da2;
+  margin: 0%;
+}
+.clock-img img {
+  width: 256px;
+  height: 256px;
+  object-fit: contain;
+  display: block;
+}
+/* 02 */
+.benefits-box2 {
+  background-color: white;
+  border-radius: 10px;
+  margin-left: 140px;
+  margin-top: 56px;
+  padding: 40px 90px 40px 50px;
+  width: 1060px;
+  height: 304px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+.text-div2 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.heading-row2 {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.text-div2 .heading02 {
+  width: 107px;
+  font-weight: 500;
+  font-size: 88px;
+  line-height: 1px;
+  color: #75bf7a;
+}
+.flex-work02 {
+  width: 218px;
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 32px;
+  margin: 0%;
+  margin-top: 15px;
+}
+.para02 {
+  width: 385px;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 23px;
+  color: #9e9da2;
+  margin: 0%;
+}
+.dollor-img img {
+  width: 256px;
+  height: 256px;
+  object-fit: contain;
+  display: block;
+}
+/* 03 */
+.benefits-box3 {
+  background-color: white;
+  border-radius: 10px;
+  margin-left: 40px;
+  margin-top: 56px;
+  padding: 40px 90px 40px 50px;
+  width: 1060px;
+  height: 304px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+.text-div3 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.heading-row3 {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.text-div3 .heading03 {
+  width: 107px;
+  font-weight: 500;
+  font-size: 88px;
+  line-height: 1px;
+  color: #75bf7a;
+}
+.flex-work03 {
+  width: 218px;
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 32px;
+  margin: 0%;
+  margin-top: 15px;
+}
+.para03 {
+  width: 520px;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 23px;
+  color: #9e9da2;
+  margin: 0%;
+}
+.dollor-img img {
+  width: 256px;
+  height: 256px;
+  object-fit: contain;
+  display: block;
+}
+/* footer  */
+.footer-div {
+  width: 100%;
+  height: auto;
+  margin-top: 250px;
+  padding: 60px;
+  border-radius: 1px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 50px;
+}
+.btn5 {
+  width: 178px;
+  height: 45px;
+  background-color: black;
+  border: none;
+  border-radius: 3px;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 700;
+}
+.btn6 {
+  width: 178px;
+  height: 45px;
+  background-color: black;
+  border: none;
+  border-radius: 3px;
+  color: white;
+  margin-right: 30px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.footer-para {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  color: #75bf7a;
+  text-align: center;
+}
+.main-footer {
+  background-color: white;
+}
+/* media query */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row; /* IMPORTANT */
+    justify-content: space-between;
+    align-items: center;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+/* .btn1 {
+    flex-direction: column;
+    gap: 30px;
+  } */
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+@media (max-width: 768px) {
+  .sec-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #heading-one {
+    font-size: 36px;
+    margin-top: 50px;
+  }
+
+  .hero-sec-para {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .hero-content {
+    order: 2;
+  }
+
+  .hero-image {
+    order: 1;
+  }
+}
+@media (max-width: 768px) {
+  .green-box {
+    flex-direction: column;
+    align-items: center;
+    /* text-align: center; */
+    padding: 10px;
+  }
+  .input-heading {
+    width: 350px;
+  }
+
+  .input-form {
+    flex-direction: column;
+    width: 100%;
+    max-width: 350px;
+    align-items: center;
+  }
+
+  .input-form input {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .btn4 {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+  }
+}
+@media (max-width: 768px) {
+  .benefits-box,
+  .benefits-box2,
+  .benefits-box3 {
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    height: auto;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .footer-div {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
